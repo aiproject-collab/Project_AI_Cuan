@@ -5,7 +5,8 @@ A reusable, production-oriented AI skill for planning and producing cinematic fa
 ## Quick links
 
 - [Main skill instructions](SKILL.md)
-- [Installation and activation](INSTALLATION.md)
+- [Gemini website/app installation](GEMINI_INSTALLATION.md)
+- [Installation and activation for other hosts](INSTALLATION.md)
 - [Project brief template](templates/project-brief.md)
 - [Story template](templates/story-template.md)
 - [Character sheet](templates/character-sheet.md)
